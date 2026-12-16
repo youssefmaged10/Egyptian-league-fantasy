@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Egyptian Premier League Fantasy 2026/27 • فانتازي الدوري المصري</title>
+  <link rel="icon" type="image/jpeg" href="/static/assets/brand-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Navigation -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand" id="brandHomeBtn">
+          <div class="brand-badge">
+            <img class="brand-logo-img" src="/static/assets/brand-logo.jpg" onerror="this.onerror=null;this.src='http://127.0.0.1:8000/assets/brand-logo.jpg';" alt="Egyptian Premier League Fantasy" />
+          </div>
+          <div class="brand-text">
+            <span class="brand-title">EPL Fantasy</span>
+            <span class="brand-sub">Egyptian Premier League 2026/27</span>
+          </div>
+        </div>
+
+        <nav class="nav-tabs" id="desktopNavTabs" aria-label="Primary Navigation">
+          <button class="nav-tab active" data-tab="pick-team">Pick Team</button>
+          <button class="nav-tab" data-tab="points">Points</button>
+          <button class="nav-tab" data-tab="transfers">Transfers</button>
+          <button class="nav-tab" data-tab="leagues">Leagues</button>
+          <button class="nav-tab" data-tab="fixtures">Fixtures</button>
+        </nav>
+
+        <div class="topbar-actions">
+          <button class="btn-outline-sm hide-xs" id="openKitsGalleryBtn" title="View all 20 clubs, logos & 2026/27 kits">
+            <span>26/27 Kits</span>
+          </button>
+
+          <div class="auth-header-actions" id="loggedOutHeader" style="display:none;">
+            <button class="btn-outline-sm" id="hdrLoginBtn">Sign In</button>
+            <button class="btn-primary-sm" id="hdrRegisterBtn">Register</button>
+          </div>
+
+          <div class="auth-header-actions" id="loggedInHeader">
+            <div class="manager-pill" id="managerHeaderPill">
+              <span class="manager-dot"></span>
+              <div>
+                <div class="manager-pill-team" id="hdrTeamName">Cairo Pharaohs</div>
+                <div class="manager-pill-pts" id="hdrTotalPts">742 pts • #1,420</div>
+              </div>
+            </div>
+            <button class="btn-outline-sm" id="logoutBtn" title="Sign out">Logout</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="main-container" id="mainContainer">
+      <div class="loading-state">
+        <div class="spinner"></div>
+        <p>Loading 2026/27 Egyptian Premier League Fantasy...</p>
+      </div>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+      <button class="mobile-nav-item active" data-tab="pick-team">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L4 6v6c0 5 3.5 9.5 8 10 4.5-.5 8-5 8-10V6l-8-4z"/></svg>
+        <span>Pick Team</span>
+      </button>
+      <button class="mobile-nav-item" data-tab="points">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
+        <span>Points</span>
+      </button>
+      <button class="mobile-nav-item" data-tab="transfers">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 16V4m0 0L3 8m4-4l4 4M17 8v12m0 0l4-4m-4 4l-4-4"/></svg>
+        <span>Transfers</span>
+      </button>
+      <button class="mobile-nav-item" data-tab="leagues">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0V4zM5 4h2v3a3 3 0 01-2-3zm12 0h2a3 3 0 01-2 3V4z"/></svg>
+        <span>Leagues</span>
+      </button>
+      <button class="mobile-nav-item" data-tab="fixtures">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        <span>Fixtures</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Modal Root -->
+  <div class="modal-backdrop hidden" id="modalBackdrop">
+    <div class="modal-card" id="modalCard"></div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
