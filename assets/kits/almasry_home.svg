@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+      <defs>
+        <clipPath id="jersey_almasry_home">
+          <path d="M41 18 C48 25 72 25 79 18 L94 23 L108 48 L92 56 L87 46 L87 104 C87 106 85 108 83 108 L37 108 C35 108 33 106 33 104 L33 46 L28 56 L12 48 L26 23 Z"/>
+        </clipPath>
+        <linearGradient id="shade_almasry_home" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+          <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+          <stop offset="100%" stop-color="#000000" stop-opacity="0.24"/>
+        </linearGradient>
+      </defs>
+
+      <!-- Drop shadow -->
+      <ellipse cx="60" cy="112" rx="30" ry="4" fill="#000000" opacity="0.35"/>
+
+      <!-- Jersey body -->
+      <g clip-path="url(#jersey_almasry_home)">
+        <rect x="10" y="14" width="100" height="98" fill="#15803D"/>
+        
+        <polygon points="34,24 48,20 89,98 76,106" fill="#FFFFFF" opacity="0.88"/>
+        <polygon points="48,20 53,20 91,92 89,98" fill="#052E16" opacity="0.55"/>
+        
+        <rect x="10" y="14" width="100" height="98" fill="url(#shade_almasry_home)"/>
+      </g>
+
+      <!-- Outline -->
+      <path d="M41 18 C48 25 72 25 79 18 L94 23 L108 48 L92 56 L87 46 L87 104 C87 106 85 108 83 108 L37 108 C35 108 33 106 33 104 L33 46 L28 56 L12 48 L26 23 Z"
+            fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.6" stroke-linejoin="round"/>
+
+      <!-- Collar -->
+      <path d="M41 18 C48 27 72 27 79 18 L75 15 C68 21 52 21 45 15 Z" fill="#FFFFFF"/>
+      <path d="M45 15 C52 20 68 20 75 15 C70 22 50 22 45 15 Z" fill="#090D0C" opacity="0.75"/>
+
+      <!-- Sleeve cuffs -->
+      <path d="M12 48 L28 56 L29.5 52.5 L14 44.5 Z" fill="#FFFFFF" opacity="0.9"/>
+      <path d="M108 48 L92 56 L90.5 52.5 L106 44.5 Z" fill="#FFFFFF" opacity="0.9"/>
+
+      <!-- Club crest & manufacturer mark on chest -->
+      <path d="M68 35 L76 35 L76 41 C76 45 72 47 72 47 C72 47 68 45 68 41 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.9"/>
+      <text x="46" y="43" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="900" font-size="7" fill="#FFFFFF" opacity="0.88">P</text>
+
+      <!-- Subtle sponsor bar -->
+      <rect x="44" y="64" width="32" height="5" rx="2.5" fill="#FFFFFF" opacity="0.18"/>
+    </svg>
